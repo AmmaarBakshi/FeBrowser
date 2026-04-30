@@ -1,0 +1,5 @@
+requests
+beautifulsoup4
+lxml
+rich
+prompt_toolkit
